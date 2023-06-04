@@ -17,7 +17,7 @@
 * 输入以下命令验证 JDK 是否正确安装：
 
 ```
-    java -version
+java -version
 ```
 如果正确安装，将显示 JDK 的版本信息。
 
