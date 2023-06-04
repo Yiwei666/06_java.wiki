@@ -2,8 +2,8 @@
 
 ### 步骤 1: 下载 Java Development Kit (JDK)
 
-* 访问 Oracle 官方网站的 Java 下载页面（[https://www.oracle.com/java/technologies/javase-jdk16-downloads.html）。](https://www.oracle.com/java/technologies/javase-jdk16-downloads.html%EF%BC%89%E3%80%82)
-* 在 "Java SE 16" 版本下，找到适合您 Windows 系统的 JDK 安装程序，并下载。
+* 访问 Oracle 官方网站的 Java 下载页面（[https://www.oracle.com/java/technologies/downloads/#java20）。](https://www.oracle.com/java/technologies/downloads/#java20)
+* 找到适合您 Windows 系统的 JDK 安装程序，并下载。
 
 ### 步骤 2: 安装 JDK
 
