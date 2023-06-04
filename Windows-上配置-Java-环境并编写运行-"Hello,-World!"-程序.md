@@ -27,11 +27,11 @@ java -version
 * 在文件中输入以下代码：
 
 ```
-    public class HelloWorld {
-        public static void main(String[] args) {
-            System.out.println("Hello, World!");
-        }
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
     }
+}
 ```
 将文件保存为 "HelloWorld.java"。
 
