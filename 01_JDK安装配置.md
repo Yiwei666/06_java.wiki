@@ -1,6 +1,6 @@
 # 1. JDK 介绍
 
-### 1. Java Development Kit
+### 1. Java 开发工具包
 
 JDK 是 Java Development Kit（Java 开发工具包）的缩写，它是用于 Java 应用程序开发的软件包。JDK 包含了开发和运行 Java 应用程序所需的工具、库和运行时环境。
 
