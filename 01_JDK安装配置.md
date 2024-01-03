@@ -58,7 +58,7 @@ java -version
 * 使用任何文本编辑器（如 Notepad++、Visual Studio Code 等），创建一个新的文本文件。
 * 在文件中输入以下代码：
 
-```
+```java
 public class HelloWorld {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
