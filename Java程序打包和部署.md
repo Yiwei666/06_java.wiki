@@ -86,8 +86,15 @@ candle -?
 
 ## 3. jpackage打包exe文件
 
+`jpackage` 命令用于将 Java 应用程序打包成可执行文件。如果你想将 JAR 文件打包成 EXE 文件，你可以使用以下命令：
 
+```cmd
+jpackage --type exe --name YourAppName --input InputDirectory --main-jar YourMainJarFile.jar --main-class YourMainClass
 ```
+
+
+
+```cmd
 jpackage --name MyV2ray --input . --main-jar V2RayCommandExecutor.jar --main-class V2RayCommandExecutorWithTermination
 ```
 
