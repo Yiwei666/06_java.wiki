@@ -59,7 +59,8 @@ java -jar V2RayCommandExecutor.jar
 
 - 下载 WiX 工具集：
 
-前往 [WiX 工具集官网](https://wixtoolset.org/) 下载 WiX 工具集的最新版本。
+前往[wix3 Github仓库](https://github.com/wixtoolset/wix3/releases/tag/wix3112rtm)， 选择底部的[wix311.exe](https://github.com/wixtoolset/wix3/releases/download/wix3112rtm/wix311.exe) 
+
 
 - 安装 WiX 工具集：
 
