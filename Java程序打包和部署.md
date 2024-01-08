@@ -111,6 +111,21 @@ jpackage --name MyV2ray --input . --main-jar V2RayCommandExecutor.jar --main-cla
 
 注意：打包成exe文件时，`--type exe`参数可以省略。
 
+### 3. 添加ico图标
+
+注意：
+
+1. jpackage 期望指定的图标文件是 ICO 文件，而不是 PNG 文件
+
+2. 使用`--icon`命令指定ico文件路径
+
+3. 使用`--win-menu`在 Windows 安装程序中设置开始菜单项，并确保它使用指定的 ICO 图标。
+
+
+```
+jpackage --name MyV2ray --input . --main-jar V2RayCommandExecutor.jar --main-class V2RayCommandExecutorWithTermination --icon v.ico --win-menu
+```
+
 
 ### 4. exe文件安装
 
