@@ -82,8 +82,9 @@ candle -?
 
 - wix工具集安装教程：https://mp.weixin.qq.com/s/Bl2WPxWXcqM2u7caJl6zeQ
 
-# 2. jpackage打包exe文件
 
+
+## 3. jpackage打包exe文件
 
 
 ```
