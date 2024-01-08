@@ -82,8 +82,13 @@ candle -?
 
 - wix工具集安装教程：https://mp.weixin.qq.com/s/Bl2WPxWXcqM2u7caJl6zeQ
 
+# 2. jpackage打包exe文件
 
 
+
+```
+jpackage --name MyV2ray --input . --main-jar V2RayCommandExecutor.jar --main-class V2RayCommandExecutorWithTermination
+```
 
 
 
