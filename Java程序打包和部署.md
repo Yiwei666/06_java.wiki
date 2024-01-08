@@ -86,7 +86,7 @@ candle -?
 
 ## 3. jpackage打包exe文件
 
-### 1. jpackage命令行
+### 1. jpackage打包基本命令行
 
 `jpackage` 命令用于将 Java 应用程序打包成可执行文件。如果你想将 JAR 文件打包成 EXE 文件，你可以使用以下命令：
 
@@ -101,6 +101,8 @@ jpackage --type exe --name YourAppName --input InputDirectory --main-jar YourMai
 * YourMainJarFile.jar：你的应用程序的主 JAR 文件。
 * YourMainClass：你的应用程序的主类。
 
+### 2. 当前目录下打包示例
+
 将当前目录下`V2RayCommandExecutor.jar`文件转换为`MyV2ray.exe`文件的命令行如下，输出文件同样位于当前目录下
 
 ```
@@ -110,7 +112,7 @@ jpackage --name MyV2ray --input . --main-jar V2RayCommandExecutor.jar --main-cla
 注意：打包成exe文件时，`--type exe`参数可以省略。
 
 
-### 2. exe文件安装
+### 4. exe文件安装
 
 默认安装目录通常位于 `C:\Program Files`路径下
 
