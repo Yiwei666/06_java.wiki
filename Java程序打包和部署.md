@@ -48,13 +48,27 @@ java -jar V2RayCommandExecutor.jar
 这个命令使用JAR文件执行你的Java程序。
 
 
+## 2. 下载安装Wix工具集
+
+### 1. 介绍
+
+在 jpackage 打包成exe文件时，它依赖于 WiX 工具集来创建 Windows 安装程序。
 
 
+### 2. 安装步骤
+
+- 下载 WiX 工具集：
+
+前往 [WiX 工具集官网](https://wixtoolset.org/) 下载 WiX 工具集的最新版本。
+
+- 安装 WiX 工具集：
+
+执行下载的 WiX 工具集安装程序，并按照安装程序的指导完成安装。在安装过程中，你可能会看到选项来将 WiX 工具的安装目录添加到系统的 `PATH` 环境变量中，确保选择了这个选项。
 
 
+### 参考资料
 
-
-
+- wix工具集安装教程：https://mp.weixin.qq.com/s/Bl2WPxWXcqM2u7caJl6zeQ
 
 
 
