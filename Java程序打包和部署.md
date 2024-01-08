@@ -8,7 +8,7 @@
 
 确保已经编译了你的Java代码。如果还没有，请打开命令提示符，导航到包含你的Java文件（V2RayCommandExecutorWithTermination.java）的目录，并运行：
 
-```java
+```cmd
 javac V2RayCommandExecutorWithTermination.java
 ```
 
