@@ -33,6 +33,8 @@ public class DisplayStringsExample {
 
 ### 2. 字符串常见操作和函数
 
+这段代码演示了字符串连接、长度获取、比较、查找、替换、分割、截取、格式化等常见操作。
+
 ```java
 public class StringOperationsExample {
     public static void main(String[] args) {
