@@ -1,5 +1,7 @@
 # 1. 在画面上显示字符
 
+### 1. 输出字符串
+
 ```java
 public class DisplayStringsExample {
     public static void main(String[] args) {
@@ -29,6 +31,55 @@ public class DisplayStringsExample {
 }
 ```
 
+### 2. 字符串常见操作和函数
+
+```java
+public class StringOperationsExample {
+    public static void main(String[] args) {
+        // 字符串连接
+        String str1 = "Hello";
+        String str2 = "World";
+        String result = str1 + " " + str2;
+        System.out.println("字符串连接结果: " + result);
+
+        // 字符串长度
+        String lengthExample = "Java";
+        int length = lengthExample.length();
+        System.out.println("字符串长度: " + length);
+
+        // 字符串比较
+        String compareStr1 = "Hello";
+        String compareStr2 = "hello";
+        boolean isEqual = compareStr1.equals(compareStr2);
+        System.out.println("字符串比较结果: " + isEqual);
+
+        // 字符串查找和替换
+        String findReplaceExample = "Java is fun";
+        int index = findReplaceExample.indexOf("is");
+        String replacedString = findReplaceExample.replace("Java", "Python");
+        System.out.println("字符串查找位置: " + index);
+        System.out.println("替换后的字符串: " + replacedString);
+
+        // 字符串分割
+        String splitExample = "John,Jane,Jim";
+        String[] names = splitExample.split(",");
+        System.out.print("字符串分割结果: ");
+        for (String name : names) {
+            System.out.print(name + " ");
+        }
+        System.out.println();
+
+        // 字符串截取
+        String substringExample = "Hello, World!";
+        String subText = substringExample.substring(7);
+        System.out.println("字符串截取结果: " + subText);
+
+        // 字符串格式化
+        String formattedString = String.format("Hello, %s!", "Java");
+        System.out.println("格式化字符串: " + formattedString);
+    }
+}
+```
 
 # 2. 使用变量
 # 3. 程序流程之分支
