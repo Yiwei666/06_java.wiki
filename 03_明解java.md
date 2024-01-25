@@ -2,6 +2,8 @@
 
 ### 1. 输出字符串
 
+当在Java中显示字符字符串常量、进行字符串拼接、使用换行符、自由书写和缩进时，可以使用以下示例代码：
+
 ```java
 public class DisplayStringsExample {
     public static void main(String[] args) {
