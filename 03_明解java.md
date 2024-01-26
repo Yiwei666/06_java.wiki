@@ -85,6 +85,125 @@ public class StringOperationsExample {
 }
 ```
 
+### 3. 修饰符
+
+在Java语言中，有多种修饰符，它们用于限定类、方法、变量等的访问和使用权限。以下是Java中常见的修饰符：
+
+- 访问修饰符（Access Modifiers）：
+  - public： 可以被任何其他类访问。
+  - protected： 可以被同一包内的类和子类访问。
+  - default（默认，没有关键字）： 只能被同一包内的类访问。
+  - private： 只能被同一类内部访问。
+
+- 非访问修饰符（Non-access Modifiers）：
+  - static： 表示类的成员（方法或变量）是静态的，属于类而不是实例。
+  - final： 表示该成员不可被继承、修改或重写，常用于常量、方法、类。
+  - abstract： 用于声明抽象类和抽象方法。
+  - synchronized： 用于方法或代码块，保证在同一时刻只能由一个线程执行。
+  - volatile： 用于变量，表明该变量可能被多个线程同时修改，防止编译器优化。
+
+```java
+// 访问修饰符示例
+class AccessModifiersExample {
+    // 公有变量
+    public int publicVariable = 10;
+    
+    // 受保护变量
+    protected String protectedVariable = "Hello, protected!";
+    
+    // 默认变量，没有明确的访问修饰符，默认为包私有
+    String defaultVariable = "Default variable";
+    
+    // 私有变量，只能在类内部访问
+    private double privateVariable = 3.14;
+
+    // 公有方法
+    public void publicMethod() {
+        System.out.println("Public method");
+    }
+
+    // 受保护方法
+    protected void protectedMethod() {
+        System.out.println("Protected method");
+    }
+
+    // 默认方法
+    void defaultMethod() {
+        System.out.println("Default method");
+    }
+
+    // 私有方法
+    private void privateMethod() {
+        System.out.println("Private method");
+    }
+}
+
+// 非访问修饰符示例
+class NonAccessModifiersExample {
+    // 静态变量，属于类而不是实例
+    static int staticVariable = 100;
+
+    // final变量，不可修改
+    final String finalVariable = "This is final";
+
+    // 抽象类，包含抽象方法
+    abstract class AbstractExample {
+        abstract void abstractMethod();
+    }
+
+    // 同步方法，保证在同一时刻只能由一个线程执行
+    public synchronized void synchronizedMethod() {
+        System.out.println("Synchronized method");
+    }
+
+    // volatile变量，表明该变量可能被多个线程同时修改
+    volatile boolean flag = false;
+}
+
+public class Main {
+    public static void main(String[] args) {
+        AccessModifiersExample accessExample = new AccessModifiersExample();
+
+        // 访问修饰符示例
+        System.out.println(accessExample.publicVariable); // 公有变量
+        System.out.println(accessExample.protectedVariable); // 受保护变量
+        System.out.println(accessExample.defaultVariable); // 默认变量
+        // System.out.println(accessExample.privateVariable); // 私有变量，无法在其他类中直接访问
+
+        accessExample.publicMethod(); // 公有方法
+        accessExample.protectedMethod(); // 受保护方法
+        accessExample.defaultMethod(); // 默认方法
+        // accessExample.privateMethod(); // 私有方法，无法在其他类中直接调用
+
+        // 非访问修饰符示例
+        System.out.println(NonAccessModifiersExample.staticVariable); // 静态变量
+        // NonAccessModifiersExample.staticVariable = 200; // 静态变量可修改
+
+        NonAccessModifiersExample nonAccessExample = new NonAccessModifiersExample();
+        System.out.println(nonAccessExample.finalVariable); // final变量
+
+        nonAccessExample.synchronizedMethod(); // 同步方法
+
+        // volatile修饰符示例
+        new Thread(() -> {
+            try {
+                Thread.sleep(1000);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+            nonAccessExample.flag = true;
+        }).start();
+
+        while (!nonAccessExample.flag) {
+            // 在这里等待flag变为true
+        }
+        System.out.println("Flag is true");
+    }
+}
+```
+
+
+
 # 2. 使用变量
 # 3. 程序流程之分支
 # 4. 程序流程之循环
