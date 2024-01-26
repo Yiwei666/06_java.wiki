@@ -207,6 +207,55 @@ public class Main {
 
 # 2. 使用变量
 
+当谈论Java中的变量、输出运算结果、变量和初始化、通过键盘输入、运算符和操作数、final变量、生成随机数、字符串的读入时，可以使用以下Java代码段演示这些知识点：
+
+```java
+import java.util.Scanner;
+import java.util.Random;
+
+public class VariableExample {
+
+    public static void main(String[] args) {
+        // 变量和初始化
+        int x = 5;
+        int y = 10;
+
+        // 输出运算结果
+        System.out.println("变量和初始化：");
+        System.out.println("x = " + x);
+        System.out.println("y = " + y);
+
+        // 通过键盘输入
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("请输入一个整数: ");
+        int userInput = scanner.nextInt();
+        System.out.println("你输入的整数是: " + userInput);
+
+        // 运算符和操作数
+        int sum = x + y;
+        System.out.println("x + y = " + sum);
+
+        // final变量
+        final double PI = 3.14159;
+        System.out.println("PI = " + PI);
+
+        // 生成随机数
+        Random random = new Random();
+        int randomNumber = random.nextInt(100); // 生成0到99之间的随机整数
+        System.out.println("随机数: " + randomNumber);
+
+        // 字符串的读入
+        scanner.nextLine(); // 消耗掉上一个nextInt()后的换行符
+        System.out.print("请输入一个字符串: ");
+        String userInputString = scanner.nextLine();
+        System.out.println("你输入的字符串是: " + userInputString);
+
+        // 关闭Scanner
+        scanner.close();
+    }
+}
+```
+
 [返回顶部](#top)
 
 # 3. 程序流程之分支
