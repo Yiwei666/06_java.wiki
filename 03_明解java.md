@@ -260,6 +260,51 @@ public class VariableExample {
 
 ### 2. 通过键盘输入
 
+Scanner类构造函数
+
+```java
+import java.io.File;
+import java.io.InputStream;
+import java.io.StringReader;
+import java.util.Scanner;
+
+public class ScannerExample {
+    public static void main(String[] args) {
+        // 1. 从标准输入流创建
+        Scanner scannerFromSystemIn = new Scanner(System.in);
+        System.out.print("Enter an integer: ");
+        int userInput1 = scannerFromSystemIn.nextInt();
+        System.out.println("You entered: " + userInput1);
+        scannerFromSystemIn.close();
+
+        // 2. 从文件创建
+        try {
+            File file = new File("input.txt");
+            Scanner scannerFromFile = new Scanner(file);
+            while (scannerFromFile.hasNext()) {
+                System.out.println("File Content: " + scannerFromFile.next());
+            }
+            scannerFromFile.close();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+
+        // 3. 从字符串创建
+        String inputString = "Hello World!";
+        Scanner scannerFromString = new Scanner(inputString);
+        System.out.println("String Content: " + scannerFromString.nextLine());
+        scannerFromString.close();
+
+        // 4. 从可分隔的字符数据流创建
+        StringReader stringReader = new StringReader("1 2 3 4 5");
+        Scanner scannerFromReadable = new Scanner(stringReader);
+        while (scannerFromReadable.hasNextInt()) {
+            System.out.println("Number: " + scannerFromReadable.nextInt());
+        }
+        scannerFromReadable.close();
+    }
+}
+```
 
 
 [返回顶部](#top)
