@@ -260,7 +260,7 @@ public class VariableExample {
 
 ### 2. 通过键盘输入
 
-Scanner类构造函数
+`Scanner` 类的构造函数用于创建 `Scanner` 对象，可通过不同的构造函数关联到标准输入、文件、字符串等不同输入源，以便从中读取数据。
 
 ```java
 import java.io.File;
