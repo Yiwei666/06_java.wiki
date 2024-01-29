@@ -379,6 +379,70 @@ public class ScannerExample {
 
 # 3. 程序流程之分支
 
+### 1. 程序设计的基本元素和语言特性
+
+这个简单的示例涵盖了switch语句、break语句、表达式语句、空语句、程序块、算法运算符的优先级和结合性、表达式和求值、关键字和标识符等概念。
+
+```java
+public class JavaConceptsExample {
+
+    public static void main(String[] args) {
+        // switch语句示例
+        int dayOfWeek = 3;
+        switch (dayOfWeek) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            // ... more cases
+            default:
+                System.out.println("Other day");
+        }
+
+        // break语句在循环中的使用示例
+        for (int i = 0; i < 5; i++) {
+            if (i == 3) {
+                break; // terminates the loop when i equals 3
+            }
+            System.out.println("Loop iteration: " + i);
+        }
+
+        // 表达式语句和空语句示例
+        int x = 10;
+        x++; // 表达式语句
+        ;    // 空语句
+
+        // 程序块示例
+        {
+            int y = 5;
+            System.out.println("Block variable y: " + y);
+        }
+
+        // 算法运算符的优先级和结合性示例
+        int result = 5 * (3 + 2) / 2; // 乘法优先级高于加法
+
+        // 表达式和求值示例
+        int a = 5;
+        int b = 3;
+        int c = a + b; // 表达式求值
+
+        // 关键字和标识符示例
+        int age = 25; // 使用标识符age
+        if (age > 18) {
+            System.out.println("Adult");
+        } else {
+            System.out.println("Minor");
+        }
+    }
+}
+```
+
+
 [返回顶部](#top)
 
 # 4. 程序流程之循环
