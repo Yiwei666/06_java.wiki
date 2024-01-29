@@ -315,52 +315,52 @@ public class ScannerExample {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        // Reading an integer
-        System.out.print("Enter an integer: ");
+        // 读取整数
+        System.out.print("输入一个整数：");
         int intValue = scanner.nextInt();
-        System.out.println("You entered: " + intValue);
+        System.out.println("你输入的是：" + intValue);
 
-        // Reading a double
-        System.out.print("Enter a double: ");
+        // 读取双精度浮点数
+        System.out.print("输入一个双精度浮点数：");
         double doubleValue = scanner.nextDouble();
-        System.out.println("You entered: " + doubleValue);
+        System.out.println("你输入的是：" + doubleValue);
 
-        // Reading a word (a sequence of characters separated by whitespace)
-        System.out.print("Enter a word: ");
+        // 读取一个单词（由空格分隔的字符序列）
+        System.out.print("输入一个单词：");
         String word = scanner.next();
-        System.out.println("You entered: " + word);
+        System.out.println("你输入的是：" + word);
 
-        // Reading a boolean
-        System.out.print("Enter a boolean (true/false): ");
+        // 读取布尔值
+        System.out.print("输入一个布尔值（true/false）：");
         boolean boolValue = scanner.nextBoolean();
-        System.out.println("You entered: " + boolValue);
+        System.out.println("你输入的是：" + boolValue);
 
-        // Reading a byte
-        System.out.print("Enter a byte: ");
+        // 读取字节
+        System.out.print("输入一个字节：");
         byte byteValue = scanner.nextByte();
-        System.out.println("You entered: " + byteValue);
+        System.out.println("你输入的是：" + byteValue);
 
-        // Reading a short
-        System.out.print("Enter a short: ");
+        // 读取短整数
+        System.out.print("输入一个短整数：");
         short shortValue = scanner.nextShort();
-        System.out.println("You entered: " + shortValue);
+        System.out.println("你输入的是：" + shortValue);
 
-        // Reading a long
-        System.out.print("Enter a long: ");
+        // 读取长整数
+        System.out.print("输入一个长整数：");
         long longValue = scanner.nextLong();
-        System.out.println("You entered: " + longValue);
+        System.out.println("你输入的是：" + longValue);
 
-        // Reading a float
-        System.out.print("Enter a float: ");
+        // 读取浮点数
+        System.out.print("输入一个浮点数：");
         float floatValue = scanner.nextFloat();
-        System.out.println("You entered: " + floatValue);
+        System.out.println("你输入的是：" + floatValue);
 
-        // Example of using useDelimiter
-        System.out.print("Enter words separated by commas: ");
+        // 使用 useDelimiter 方法的示例
+        System.out.print("输入以逗号分隔的单词：");
         scanner.useDelimiter(",");
         while (scanner.hasNext()) {
             String token = scanner.next();
-            System.out.println("Token: " + token);
+            System.out.println("单词：" + token);
         }
 
         scanner.close();
