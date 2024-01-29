@@ -306,6 +306,69 @@ public class ScannerExample {
 }
 ```
 
+### 3. Scanner类方法
+
+```java
+import java.util.Scanner;
+
+public class ScannerExample {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // Reading an integer
+        System.out.print("Enter an integer: ");
+        int intValue = scanner.nextInt();
+        System.out.println("You entered: " + intValue);
+
+        // Reading a double
+        System.out.print("Enter a double: ");
+        double doubleValue = scanner.nextDouble();
+        System.out.println("You entered: " + doubleValue);
+
+        // Reading a word (a sequence of characters separated by whitespace)
+        System.out.print("Enter a word: ");
+        String word = scanner.next();
+        System.out.println("You entered: " + word);
+
+        // Reading a boolean
+        System.out.print("Enter a boolean (true/false): ");
+        boolean boolValue = scanner.nextBoolean();
+        System.out.println("You entered: " + boolValue);
+
+        // Reading a byte
+        System.out.print("Enter a byte: ");
+        byte byteValue = scanner.nextByte();
+        System.out.println("You entered: " + byteValue);
+
+        // Reading a short
+        System.out.print("Enter a short: ");
+        short shortValue = scanner.nextShort();
+        System.out.println("You entered: " + shortValue);
+
+        // Reading a long
+        System.out.print("Enter a long: ");
+        long longValue = scanner.nextLong();
+        System.out.println("You entered: " + longValue);
+
+        // Reading a float
+        System.out.print("Enter a float: ");
+        float floatValue = scanner.nextFloat();
+        System.out.println("You entered: " + floatValue);
+
+        // Example of using useDelimiter
+        System.out.print("Enter words separated by commas: ");
+        scanner.useDelimiter(",");
+        while (scanner.hasNext()) {
+            String token = scanner.next();
+            System.out.println("Token: " + token);
+        }
+
+        scanner.close();
+    }
+}
+```
+
+
 
 [返回顶部](#top)
 
