@@ -33,7 +33,7 @@ public class DisplayStringsExample {
 }
 ```
 
-Java中的 String 类型不是基本数据类型，而是一个引用数据类型。**基本数据类型**（primitive data types）是 Java 语言的一部分，包括 int、double、char 等，它们是直接存储数据值的简单类型。而**引用数据类型**（reference data types）则是通过引用地址访问的对象类型。
+Java中的 String 类型不是基本数据类型，而是一个引用数据类型。`基本数据类型`（primitive data types）是 Java 语言的一部分，包括 int、double、char 等，它们是直接存储数据值的简单类型。而`引用数据类型`（reference data types）则是通过引用地址访问的对象类型。
 
 在Java中，String 是一个类，而不是基本数据类型。当你创建一个字符串时，实际上是在内存中创建了一个 String 对象。
 
