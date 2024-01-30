@@ -445,6 +445,8 @@ public class JavaConceptsExample {
 
 ### 2. if语句
 
+下面这个例子演示了一些基本的if语句的使用情况，包括简单的条件判断、if-else结构、嵌套if语句、布尔逻辑和switch语句。
+
 ```java
 public class IfExample {
     public static void main(String[] args) {
