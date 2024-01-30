@@ -207,8 +207,9 @@ public class Main {
 }
 ```
 
-
 [返回顶部](#top)
+
+
 
 # 2. 使用变量
 
@@ -373,9 +374,9 @@ public class ScannerExample {
 }
 ```
 
-
-
 [返回顶部](#top)
+
+
 
 # 3. 程序流程之分支
 
@@ -442,8 +443,78 @@ public class JavaConceptsExample {
 }
 ```
 
+### 2. if语句
+
+```java
+public class IfExample {
+    public static void main(String[] args) {
+        int x = 10;
+        int y = 20;
+        int age = 25;
+        boolean isStudent = true;
+
+        // 基本if语句
+        if (x < y) {
+            System.out.println("x is less than y");
+        }
+
+        // if-else语句
+        if (age >= 18) {
+            System.out.println("You are an adult.");
+        } else {
+            System.out.println("You are a minor.");
+        }
+
+        // if-else if-else语句
+        int score = 85;
+        if (score >= 90) {
+            System.out.println("Excellent!");
+        } else if (score >= 80) {
+            System.out.println("Good job!");
+        } else {
+            System.out.println("Keep improving!");
+
+        // 嵌套if语句
+        if (isStudent) {
+            if (age >= 18) {
+                System.out.println("You are a student and an adult.");
+            } else {
+                System.out.println("You are a student but a minor.");
+            }
+        } else {
+            System.out.println("You are not a student.");
+        }
+
+        // 布尔逻辑
+        boolean sunny = true;
+        boolean warm = true;
+        if (sunny && warm) {
+            System.out.println("It's a sunny and warm day!");
+        }
+
+        // switch语句
+        int dayOfWeek = 3;
+        switch (dayOfWeek) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            // 其他case...
+            default:
+                System.out.println("Unknown day");
+        }
+    }
+}
+```
 
 [返回顶部](#top)
+
+
 
 # 4. 程序流程之循环
 [返回顶部](#top)
