@@ -514,6 +514,54 @@ public class IfExample {
 }
 ```
 
+### 3. 逻辑运算符和条件运算符
+
+```java
+import java.util.Scanner;
+
+public class LogicalAndConditionalOperatorsExample {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // 逻辑运算符示例
+        System.out.println("逻辑运算符示例：");
+        System.out.println("请输入一个整数：");
+        int number = scanner.nextInt();
+
+        if (number > 0 && number <= 10) {
+            System.out.println("输入的数字在1到10之间");
+        } else {
+            System.out.println("输入的数字不在1到10之间");
+        }
+
+        boolean isEven = (number % 2 == 0);
+        boolean isPositive = (number > 0);
+
+        if (isEven && isPositive) {
+            System.out.println("输入的数字是正偶数");
+        } else if (!isEven && isPositive) {
+            System.out.println("输入的数字是正奇数");
+        } else {
+            System.out.println("输入的数字不是正奇数或者正偶数");
+        }
+
+        // 逻辑或运算符示例
+        System.out.println("\n逻辑或运算符示例：");
+        if (isEven || isPositive) {
+            System.out.println("输入的数字是正偶数或者正数");
+        } else {
+            System.out.println("输入的数字不是正偶数或者正数");
+        }
+
+        // 条件运算符示例
+        System.out.println("\n条件运算符示例：");
+        String result = (number > 0) ? "正数" : "零或负数";
+        System.out.println("输入的数字是：" + result);
+    }
+}
+```
+
+
 [返回顶部](#top)
 
 
