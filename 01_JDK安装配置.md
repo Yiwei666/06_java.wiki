@@ -53,6 +53,10 @@ Java 相对于 C/C++ 具有以下优势：
 * 访问 Oracle 官方网站的 Java 下载页面（[https://www.oracle.com/java/technologies/downloads/#java20）。](https://www.oracle.com/java/technologies/downloads/#java20)
 * 找到适合您 Windows 系统的 JDK 安装程序，并下载。
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240206-232730.png" alt="Image Description" width="900">
+</p>
+
 ### 步骤 2: 安装 JDK
 
 * 打开下载的 JDK 安装程序。
