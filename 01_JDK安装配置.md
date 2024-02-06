@@ -61,14 +61,32 @@ Java 相对于 C/C++ 具有以下优势：
 
 * 打开下载的 JDK 安装程序。
 * 按照安装向导的指示，选择安装 JDK 的位置和其他选项。
-* 在jdk的自定义安装目录下(`D:\software\14_java\installfile`)，运行如下命令，使用 `jlink.exe` 工具生成一个包含 `ava.desktop` 模块的自定义 JRE，JRE 将被输出到当前目录下的一个名为 jre 的子目录中。
+* 在jdk的自定义安装目录下(`D:\software\14_java\installfile`)，运行如下命令，使用 `jlink.exe` 工具生成一个包含 `java.desktop` 模块的自定义 JRE，JRE 将被输出到当前目录下的一个名为 jre 的子目录中。
 
 ```cmd
 D:\software\14_java\installfile\bin\jlink.exe --module-path jmods --add-modules java.desktop --output jre
 ```
 
-* 
+* 新建系统环境变量
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240206-233745.png" alt="Image Description" width="700">
+</p>
+
+* 在系统环境变量Path列表中新增如下两个路径
+
+```
+%JAVA_HOME%\jre\bin
+%JAVA_HOME%bin
+```
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240206-234134.png" alt="Image Description" width="700">
+</p>
+
+
+
+参考资料：https://developer.aliyun.com/article/1138476
 
 ### 步骤 3: 验证安装
 
