@@ -114,8 +114,8 @@ jpackage --name MyV2ray --input . --main-jar V2RayCommandExecutor.jar --main-cla
 
 注意：打包成exe文件时，`--type exe`参数可以省略。
 
-### 3. 添加ico图标
 
+### 3. 添加ico图标并设置windows开始菜单项
 
 ```
 jpackage --name MyV2ray --input . --main-jar V2RayCommandExecutor.jar --main-class V2RayCommandExecutorWithTermination --icon v.ico --win-menu
